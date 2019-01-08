@@ -12,8 +12,11 @@ When we run the component we will have three buttons that will generate the metr
 
 **Generate Metrics File :** This button will generate different .txt files, with the name of the workspace and the different classes that exists. This files will be stored in the workspace.
 
-When someone extends my plug-in when pressed the Metrics of the Project in the end 
+When someone extends my plug-in when pressed the Metrics of the Project the metrics that have been asked to add will appear in the end of the table generated. 
 
+The same will happen to the class, but only if the class that is selected in the editor is the class that the user asked for.
+
+My service will show and return a table with the metrics of the class requested, for that is necessary to give the full path of the class, the name of the class without the extension .java and the Composite where the table is going to be added.
 
 
 
