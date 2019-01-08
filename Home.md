@@ -6,10 +6,13 @@ My component is Metrics functionalities for PIDESCO.
 
 When we run the component we will have three buttons that will generate the metrics:
 
-Metrics Project : Will calculate the metrics of the workspace, and give the total and average of this metrics, "Number of Packages", "Number of Classes", "Number of Methods", "Number of Methods Override", "Number of Static Attributes", 			"Number of Attributes" and "Total Lines of Code".
+**Metrics of the Project :** Will calculate the metrics of the workspace, and give the total and average of this metrics, "Number of Packages", "Number of Classes", "Number of Methods", "Number of Methods Override", "Number of Static Attributes", "Number of Attributes" and "Total Lines of Code".
 
 
+**Metrics of the Class :** Will calculate the metrics of the selected class in the editor, in this case we can only see the total of the metrics that exist in that class which are, "Number of Methods", "Number of Methods Override", "Number of Static Attributes","Number of Attributes", "Total Lines of Code" and "Number of Parameters"
 
+
+When someone extends my plug-in when pressed the Metrics of the Project in the end 
 
 
 
